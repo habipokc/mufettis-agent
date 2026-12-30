@@ -40,7 +40,7 @@ Built with **LangGraph**, **FastAPI**, and **Next.js**, it combines hybrid searc
 - **Framework:** FastAPI (Python)
 - **Agent Orchestration:** 
   - **LangChain:** Handles prompt management, model interfacing (`ChatGoogleGenerativeAI`), and RAG components.
-  - **LangGraph:** Manages the agent's state (`AgentState`), strictly defines the cyclic workflow, and routes queries between specific nodes (`router`, `chitchat`, `retrieval`).
+  - **LangGraph:** Manages the agent's state (`AgentState`), defines the workflow as a graph, and routes each query from the `router` node to either `chitchat` or `search`.
 - **LLM:** Google Gemini 2.0 Flash / 2.5 Flash
 - **Dependency Management:** Poetry
 
