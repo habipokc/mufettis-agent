@@ -15,15 +15,6 @@ Built with **LangGraph**, **FastAPI**, and **Next.js**, it combines hybrid searc
 
 ---
 
-## 🚀 Live Demo
-
-Try the agent directly in your browser!
-**👉 [https://mufettis-agent.com.tr/](https://mufettis-agent.com.tr/)**
-
-> **Note:** This is a "Bring Your Own Key" (BYOK) application. You will need a Google Gemini API Key to use the live demo. The key is stored locally in your browser and never saved to our servers.
-
----
-
 ## ✨ Features
 
 - **🔍 Hybrid Retrieval System:** Combines **ChromaDB** (Semantic Search) and **BM25** (Keyword Search) for high-precision document retrieval.
